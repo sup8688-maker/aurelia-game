@@ -1978,6 +1978,14 @@ syncHud();renderHangar();renderStarMap();requestAnimationFrame(loop);
   });
 })();
 
+(function syncJukeboxAndStatsSlot(){
+  const pg=document.getElementById("page-gear"),jb=document.getElementById("open-jukebox-btn"),st=document.getElementById("open-stats-btn");
+  if(!pg||!jb)return;
+  const sync=()=>{const inGear=pg.style.display!=="none";jb.style.display=inGear?"none":"flex";if(st)st.style.display=inGear?"flex":"none";};
+  new MutationObserver(sync).observe(pg,{attributes:true,attributeFilter:["style"]});
+  sync();
+})();
+
 const shipLore={
   normal:{faction:"星輝聯邦・第一軌道防衛軍",story:"聯邦量產型泛用制空戰機，採用極光白與天際藍塗裝。結構平衡、易於改裝，是無數王牌飛行員踏入深空戰場的第一架座駕。"},
   shield:{faction:"艾瑟瑞亞重工・壁壘第七艦隊",story:"專為突破高密度彈幕防線研發的重裝堡壘機型，深海鈷藍裝甲內嵌高能偏導矩陣，能在槍林彈雨中為艦隊撐起鋼鐵防線。"},
