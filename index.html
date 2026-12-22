@@ -76,7 +76,7 @@ html,body{width:100vw;height:100dvh;margin:0;padding:0;overflow:hidden;backgroun
 }
 
 @keyframes orbPulse{0%,100%{box-shadow:0 0 12px rgba(56,189,248,.65),inset 0 0 10px rgba(125,211,252,.55);transform:scale(1)}50%{box-shadow:0 0 22px rgba(56,189,248,.95),0 0 34px rgba(14,165,233,.45),inset 0 0 14px rgba(224,242,254,.8);transform:scale(1.04)}}
-.codex-orb{width:46px !important;height:46px !important;font-size:10px !important;line-height:1.12 !important;white-space:nowrap !important;padding:0 !important;flex-shrink:0 !important;width:54px;height:54px;min-width:54px;border-radius:50%;border:1.5px solid #7dd3fc;background:radial-gradient(circle at 32% 30%,#38bdf8 0%,#0369a1 58%,#082f49 100%);color:#f0f9ff;font-size:11px;font-weight:900;line-height:1.15;letter-spacing:0.5px;display:flex;align-items:center;justify-content:center;text-align:center;cursor:pointer;padding:0;animation:orbPulse 2.4s ease-in-out infinite}
+.codex-orb{width:46px !important;height:46px !important;font-size:10px !important;line-height:1.12 !important;white-space:nowrap !important;padding:0 !important;flex-shrink:0 !important;width:46px !important;height:46px !important;font-size:10px !important;line-height:1.12 !important;white-space:nowrap !important;padding:0 !important;flex-shrink:0 !important;width:54px;height:54px;min-width:54px;border-radius:50%;border:1.5px solid #7dd3fc;background:radial-gradient(circle at 32% 30%,#38bdf8 0%,#0369a1 58%,#082f49 100%);color:#f0f9ff;font-size:11px;font-weight:900;line-height:1.15;letter-spacing:0.5px;display:flex;align-items:center;justify-content:center;text-align:center;cursor:pointer;padding:0;animation:orbPulse 2.4s ease-in-out infinite}
 #page-gear{overflow:hidden !important;gap:4px !important}
 #page-gear #hangar-box{overflow:hidden !important;padding:5px 7px !important;gap:3px !important}
 #page-gear .row{padding:3px 6px !important;min-height:unset !important}
@@ -113,7 +113,7 @@ html,body{width:100vw;height:100dvh;margin:0;padding:0;overflow:hidden;backgroun
   0%,100%{box-shadow:0 0 12px rgba(239,68,68,.85),0 0 24px rgba(220,38,38,.55),inset 0 0 10px rgba(254,202,202,.7);border-color:#fca5a5;filter:brightness(1)}
   50%{box-shadow:0 0 22px rgba(251,146,60,1),0 0 38px rgba(239,68,68,.9),inset 0 0 15px rgba(255,255,255,.9);border-color:#fef08a;filter:brightness(1.22)}
 }
-.codex-orb{width:46px !important;height:46px !important;font-size:10px !important;line-height:1.12 !important;white-space:nowrap !important;padding:0 !important;flex-shrink:0 !important;width:52px;height:52px;min-width:52px;border-radius:50%;border:1.5px solid #fca5a5;background:radial-gradient(circle at 32% 28%,#ff7849 0%,#ef4444 42%,#b91c1c 78%,#450a0a 100%);color:#fff7ed;font-size:11px;font-weight:900;line-height:1.15;letter-spacing:0.5px;display:flex;align-items:center;justify-content:center;text-align:center;cursor:pointer;padding:0;text-shadow:0 1px 3px rgba(69,10,10,.9);animation:solarOrbFlash 1.5s ease-in-out infinite}
+.codex-orb{width:46px !important;height:46px !important;font-size:10px !important;line-height:1.12 !important;white-space:nowrap !important;padding:0 !important;flex-shrink:0 !important;width:46px !important;height:46px !important;font-size:10px !important;line-height:1.12 !important;white-space:nowrap !important;padding:0 !important;flex-shrink:0 !important;width:52px;height:52px;min-width:52px;border-radius:50%;border:1.5px solid #fca5a5;background:radial-gradient(circle at 32% 28%,#ff7849 0%,#ef4444 42%,#b91c1c 78%,#450a0a 100%);color:#fff7ed;font-size:11px;font-weight:900;line-height:1.15;letter-spacing:0.5px;display:flex;align-items:center;justify-content:center;text-align:center;cursor:pointer;padding:0;text-shadow:0 1px 3px rgba(69,10,10,.9);animation:solarOrbFlash 1.5s ease-in-out infinite}
 
 .sec-nav{width:30px;height:28px;min-width:30px;border-radius:8px;border:1px solid rgba(250,204,21,.75);background:linear-gradient(180deg,#29220a 0%,#0b0f1d 100%);color:#fef08a;font-size:13px;font-weight:900;display:flex;align-items:center;justify-content:center;cursor:pointer;box-shadow:0 2px 8px rgba(0,0,0,.6),inset 0 1px 0 rgba(254,240,138,.35),0 0 8px rgba(250,204,21,.25);padding:0}
 .sec-nav:active{transform:scale(.93);background:rgba(250,204,21,.22)}
@@ -147,7 +147,7 @@ html,body{width:100vw;height:100dvh;margin:0;padding:0;overflow:hidden;backgroun
 <div class="stage">
 <canvas id="game" width="360" height="480"></canvas>
 <button id="jue-btn" type="button" style="display:none;position:absolute;left:10px;bottom:10px;z-index:45;padding:5px 11px;font-size:12px;font-weight:900;letter-spacing:1px;color:#fde047;background:linear-gradient(180deg,rgba(32,25,10,.94),rgba(10,8,4,.98));border:1px solid rgba(250,204,21,.85);border-radius:999px;box-shadow:0 0 12px rgba(250,204,21,.45);cursor:pointer;align-items:center;gap:4px">絕 <span id="bombs">2</span></button>
-<div id="tap-start-gate" class="overlay" style="z-index:75;background:radial-gradient(circle at 50% 42%,rgba(30,24,8,.96),#04060e 78%);gap:14px"><div class="intro-ring">👑</div><div class="intro-sub">AURELIA // 光速黑金</div><button id="tap-start-btn" class="btn" style="width:210px;margin:4px 0;font-size:13px" type="button">⚡ 點擊啟動星輝系統</button><div style="font-size:10px;color:#94a3b8">點擊後同步開啟開場雷射音效與原聲配樂</div></div>
+<div id="tap-start-gate" class="overlay" style="z-index:75;background:transparent;padding:0;overflow:hidden"><div id="gate-door-l" style="position:absolute;top:0;bottom:0;left:0;width:50%;background:repeating-linear-gradient(135deg,#06070d 0px,#06070d 12px,#0e0b06 12px,#0e0b06 24px);border-right:2px solid #fde047;box-shadow:inset -18px 0 36px rgba(250,204,21,.22),4px 0 22px rgba(250,204,21,.5);transition:transform 1.05s cubic-bezier(.22,1,.36,1)"></div><div id="gate-door-r" style="position:absolute;top:0;bottom:0;right:0;width:50%;background:repeating-linear-gradient(225deg,#06070d 0px,#06070d 12px,#0e0b06 12px,#0e0b06 24px);border-left:2px solid #fde047;box-shadow:inset 18px 0 36px rgba(250,204,21,.22),-4px 0 22px rgba(250,204,21,.5);transition:transform 1.05s cubic-bezier(.22,1,.36,1)"></div><button id="tap-start-btn" type="button" style="position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);z-index:5;width:112px;height:112px;border-radius:50%;border:2px solid #fde047;background:radial-gradient(circle at 35% 28%,#4a3810 0%,#181207 58%,#07080f 100%);color:#fde047;font-size:18px;font-weight:900;letter-spacing:4px;padding-left:4px;text-shadow:0 0 12px rgba(250,204,21,.85);box-shadow:0 0 28px rgba(250,204,21,.55),inset 0 0 16px rgba(250,204,21,.35);cursor:pointer;display:flex;align-items:center;justify-content:center">啟動</button></div>
 <div id="intro-overlay" class="overlay" style="z-index:60;background:#04060e;padding:0;overflow:hidden">
   <canvas id="intro-cg" width="360" height="480" style="width:100%;height:100%;display:block"></canvas>
   <div id="cg-caption" style="position:absolute;left:14px;right:14px;bottom:52px;text-align:center;font-size:12px;font-weight:800;letter-spacing:1.2px;color:#fef08a;text-shadow:0 0 10px rgba(250,204,21,.9),0 2px 4px #000;background:linear-gradient(90deg,transparent,rgba(7,9,18,.82),transparent);padding:6px 10px;pointer-events:none">星歷 2199・邊境星域防線遭暗影艦隊突襲…</div>
@@ -246,6 +246,10 @@ html,body{width:100vw;height:100dvh;margin:0;padding:0;overflow:hidden;backgroun
       <button type="button" class="fsize-btn active" data-fs="md">預設</button>
       <button type="button" class="fsize-btn" data-fs="sm">小</button>
     </div>
+  </div>
+  <div style="border-top:1px solid rgba(244,63,94,.3);padding-top:6px;margin-top:2px;display:flex;justify-content:space-between;align-items:center">
+    <span style="color:#fda4af">🗑 存檔管理</span>
+    <button id="reset-save-btn" type="button" style="padding:4px 10px;font-size:11px;font-weight:800;border-radius:6px;background:rgba(127,29,29,.7);border:1px solid #fb7185;color:#fecdd3;cursor:pointer">重置數據</button>
   </div>
 </div>
 <button id="resume-btn" class="btn" type="button">繼續作戰</button>
@@ -1957,7 +1961,21 @@ syncHud();renderHangar();renderStarMap();requestAnimationFrame(loop);
     rafId=requestAnimationFrame(frame);
   }
   const gate=document.getElementById("tap-start-gate"),gBtn=document.getElementById("tap-start-btn");
-  if(gate&&gBtn){gBtn.onclick=()=>{playLaserSfx();gate.style.display="none";t0=performance.now();rafId=requestAnimationFrame(frame);};}else{rafId=requestAnimationFrame(frame);}
+  if(gate&&gBtn){gBtn.onclick=()=>{gBtn.style.display="none";playLaserSfx();if(typeof window.startAureliaTheme==="function")window.startAureliaTheme();const dl=document.getElementById("gate-door-l"),dr=document.getElementById("gate-door-r");if(dl)dl.style.transform="translateX(-102%)";if(dr)dr.style.transform="translateX(102%)";t0=performance.now();rafId=requestAnimationFrame(frame);setTimeout(()=>{gate.style.display="none";},1080);};}else{rafId=requestAnimationFrame(frame);}
+})();
+(function initResetSaveBtn(){
+  const rb=document.getElementById("reset-save-btn");if(!rb)return;
+  let armed=false,tmr=0;
+  rb.addEventListener("click",()=>{
+    if(!armed){
+      armed=true;rb.textContent="確定清空？再點一次";rb.style.background="#dc2626";rb.style.color="#fff";
+      clearTimeout(tmr);tmr=setTimeout(()=>{armed=false;rb.textContent="重置數據";rb.style.background="rgba(127,29,29,.7)";rb.style.color="#fecdd3";},3200);
+    }else{
+      clearTimeout(tmr);
+      try{if(typeof SAVE_KEY!=="undefined")localStorage.removeItem(SAVE_KEY);localStorage.removeItem("aurelia_save");}catch(_){}
+      location.reload();
+    }
+  });
 })();
 
 const shipLore={
