@@ -76,7 +76,7 @@ html,body{width:100vw;height:100dvh;margin:0;padding:0;overflow:hidden;backgroun
 }
 
 @keyframes orbPulse{0%,100%{box-shadow:0 0 12px rgba(56,189,248,.65),inset 0 0 10px rgba(125,211,252,.55);transform:scale(1)}50%{box-shadow:0 0 22px rgba(56,189,248,.95),0 0 34px rgba(14,165,233,.45),inset 0 0 14px rgba(224,242,254,.8);transform:scale(1.04)}}
-.codex-orb{width:54px;height:54px;min-width:54px;border-radius:50%;border:1.5px solid #7dd3fc;background:radial-gradient(circle at 32% 30%,#38bdf8 0%,#0369a1 58%,#082f49 100%);color:#f0f9ff;font-size:11px;font-weight:900;line-height:1.15;letter-spacing:0.5px;display:flex;align-items:center;justify-content:center;text-align:center;cursor:pointer;padding:0;animation:orbPulse 2.4s ease-in-out infinite}
+.codex-orb{width:46px !important;height:46px !important;font-size:10px !important;line-height:1.12 !important;white-space:nowrap !important;padding:0 !important;flex-shrink:0 !important;width:54px;height:54px;min-width:54px;border-radius:50%;border:1.5px solid #7dd3fc;background:radial-gradient(circle at 32% 30%,#38bdf8 0%,#0369a1 58%,#082f49 100%);color:#f0f9ff;font-size:11px;font-weight:900;line-height:1.15;letter-spacing:0.5px;display:flex;align-items:center;justify-content:center;text-align:center;cursor:pointer;padding:0;animation:orbPulse 2.4s ease-in-out infinite}
 #page-gear{overflow:hidden !important;gap:4px !important}
 #page-gear #hangar-box{overflow:hidden !important;padding:5px 7px !important;gap:3px !important}
 #page-gear .row{padding:3px 6px !important;min-height:unset !important}
@@ -113,7 +113,7 @@ html,body{width:100vw;height:100dvh;margin:0;padding:0;overflow:hidden;backgroun
   0%,100%{box-shadow:0 0 12px rgba(239,68,68,.85),0 0 24px rgba(220,38,38,.55),inset 0 0 10px rgba(254,202,202,.7);border-color:#fca5a5;filter:brightness(1)}
   50%{box-shadow:0 0 22px rgba(251,146,60,1),0 0 38px rgba(239,68,68,.9),inset 0 0 15px rgba(255,255,255,.9);border-color:#fef08a;filter:brightness(1.22)}
 }
-.codex-orb{width:52px;height:52px;min-width:52px;border-radius:50%;border:1.5px solid #fca5a5;background:radial-gradient(circle at 32% 28%,#ff7849 0%,#ef4444 42%,#b91c1c 78%,#450a0a 100%);color:#fff7ed;font-size:11px;font-weight:900;line-height:1.15;letter-spacing:0.5px;display:flex;align-items:center;justify-content:center;text-align:center;cursor:pointer;padding:0;text-shadow:0 1px 3px rgba(69,10,10,.9);animation:solarOrbFlash 1.5s ease-in-out infinite}
+.codex-orb{width:46px !important;height:46px !important;font-size:10px !important;line-height:1.12 !important;white-space:nowrap !important;padding:0 !important;flex-shrink:0 !important;width:52px;height:52px;min-width:52px;border-radius:50%;border:1.5px solid #fca5a5;background:radial-gradient(circle at 32% 28%,#ff7849 0%,#ef4444 42%,#b91c1c 78%,#450a0a 100%);color:#fff7ed;font-size:11px;font-weight:900;line-height:1.15;letter-spacing:0.5px;display:flex;align-items:center;justify-content:center;text-align:center;cursor:pointer;padding:0;text-shadow:0 1px 3px rgba(69,10,10,.9);animation:solarOrbFlash 1.5s ease-in-out infinite}
 
 .sec-nav{width:30px;height:28px;min-width:30px;border-radius:8px;border:1px solid rgba(250,204,21,.75);background:linear-gradient(180deg,#29220a 0%,#0b0f1d 100%);color:#fef08a;font-size:13px;font-weight:900;display:flex;align-items:center;justify-content:center;cursor:pointer;box-shadow:0 2px 8px rgba(0,0,0,.6),inset 0 1px 0 rgba(254,240,138,.35),0 0 8px rgba(250,204,21,.25);padding:0}
 .sec-nav:active{transform:scale(.93);background:rgba(250,204,21,.22)}
@@ -147,6 +147,7 @@ html,body{width:100vw;height:100dvh;margin:0;padding:0;overflow:hidden;backgroun
 <div class="stage">
 <canvas id="game" width="360" height="480"></canvas>
 <button id="jue-btn" type="button" style="display:none;position:absolute;left:10px;bottom:10px;z-index:45;padding:5px 11px;font-size:12px;font-weight:900;letter-spacing:1px;color:#fde047;background:linear-gradient(180deg,rgba(32,25,10,.94),rgba(10,8,4,.98));border:1px solid rgba(250,204,21,.85);border-radius:999px;box-shadow:0 0 12px rgba(250,204,21,.45);cursor:pointer;align-items:center;gap:4px">絕 <span id="bombs">2</span></button>
+<div id="tap-start-gate" class="overlay" style="z-index:75;background:radial-gradient(circle at 50% 42%,rgba(30,24,8,.96),#04060e 78%);gap:14px"><div class="intro-ring">👑</div><div class="intro-sub">AURELIA // 光速黑金</div><button id="tap-start-btn" class="btn" style="width:210px;margin:4px 0;font-size:13px" type="button">⚡ 點擊啟動星輝系統</button><div style="font-size:10px;color:#94a3b8">點擊後同步開啟開場雷射音效與原聲配樂</div></div>
 <div id="intro-overlay" class="overlay" style="z-index:60;background:#04060e;padding:0;overflow:hidden">
   <canvas id="intro-cg" width="360" height="480" style="width:100%;height:100%;display:block"></canvas>
   <div id="cg-caption" style="position:absolute;left:14px;right:14px;bottom:52px;text-align:center;font-size:12px;font-weight:800;letter-spacing:1.2px;color:#fef08a;text-shadow:0 0 10px rgba(250,204,21,.9),0 2px 4px #000;background:linear-gradient(90deg,transparent,rgba(7,9,18,.82),transparent);padding:6px 10px;pointer-events:none">星歷 2199・邊境星域防線遭暗影艦隊突襲…</div>
@@ -205,11 +206,11 @@ html,body{width:100vw;height:100dvh;margin:0;padding:0;overflow:hidden;backgroun
 <div id="gear-holo-desc" style="font-size:10px;color:#f3e5ab;margin-top:2px">強化專屬主戰機核心出力與機體構造</div>
 </div>
 </div>
-<div style="display:flex;align-items:center;justify-content:center;margin-top:2px;position:relative;width:100%;min-height:54px">
-  <button id="open-jukebox-btn" type="button" title="星輝黑金點唱機・獨立音樂庫" style="position:absolute;left:4px;top:50%;transform:translateY(-50%);background:transparent;border:none;padding:0;cursor:pointer;filter:drop-shadow(0 0 8px rgba(250,204,21,.55));display:flex;align-items:center;justify-content:center"><svg width="46" height="52" viewBox="0 0 48 54" fill="none"><path d="M9 22C9 11.5 15.7 5 24 5C32.3 5 39 11.5 39 22V47C39 48.7 37.7 50 36 50H12C10.3 50 9 48.7 9 47V22Z" fill="url(#jbBg)" stroke="#fde047" stroke-width="2"/><path d="M13 22C13 14.5 17.8 9.5 24 9.5C30.2 9.5 35 14.5 35 22" stroke="#38bdf8" stroke-width="2" stroke-linecap="round"/><circle cx="24" cy="22" r="6.5" fill="#090d16" stroke="#facc15" stroke-width="1.6"/><circle cx="24" cy="22" r="2" fill="#fde047"/><rect x="14" y="33" width="20" height="12" rx="2" fill="#181308" stroke="#ca8a04" stroke-width="1.2"/><line x1="17" y1="36" x2="31" y2="36" stroke="#fde047" stroke-width="1.2"/><line x1="17" y1="39" x2="31" y2="39" stroke="#facc15" stroke-width="1.2"/><line x1="17" y1="42" x2="31" y2="42" stroke="#ca8a04" stroke-width="1.2"/><defs><linearGradient id="jbBg" x1="24" y1="5" x2="24" y2="50" gradientUnits="userSpaceOnUse"><stop stop-color="#3b2d0c"/><stop offset="1" stop-color="#0b0905"/></linearGradient></defs></svg></button>
-  <button id="open-stats-btn" class="codex-orb" style="display:none;position:absolute;left:4px;top:50%;transform:translateY(-50%);background:radial-gradient(circle at 35% 28%,#facc15,#a16207 72%) !important;border-color:#fef08a !important;color:#1c1404 !important;text-shadow:none !important;box-shadow:0 0 14px rgba(250,204,21,.6) !important" type="button" title="戰機詳細數值參數">戰機<br>詳情</button>
-  <button id="open-map-btn" class="btn" style="width:190px;margin:0" type="button">啟動出擊</button>
-  <button id="open-codex-btn" class="codex-orb" style="position:absolute;right:4px;top:50%;transform:translateY(-50%)" type="button" title="全息圖鑑・成就殿堂">圖鑑<br>殿堂</button>
+<div style="display:flex;align-items:center;justify-content:space-between;gap:8px;margin-top:2px;padding:0 4px;width:100%;box-sizing:border-box;min-height:52px">
+  <button id="open-jukebox-btn" type="button" title="星輝黑金點唱機・獨立音樂庫" style="flex-shrink:0;background:transparent;border:none;padding:0;cursor:pointer;filter:drop-shadow(0 0 8px rgba(250,204,21,.55));display:flex;align-items:center;justify-content:center"><svg width="46" height="52" viewBox="0 0 48 54" fill="none"><path d="M9 22C9 11.5 15.7 5 24 5C32.3 5 39 11.5 39 22V47C39 48.7 37.7 50 36 50H12C10.3 50 9 48.7 9 47V22Z" fill="url(#jbBg)" stroke="#fde047" stroke-width="2"/><path d="M13 22C13 14.5 17.8 9.5 24 9.5C30.2 9.5 35 14.5 35 22" stroke="#38bdf8" stroke-width="2" stroke-linecap="round"/><circle cx="24" cy="22" r="6.5" fill="#090d16" stroke="#facc15" stroke-width="1.6"/><circle cx="24" cy="22" r="2" fill="#fde047"/><rect x="14" y="33" width="20" height="12" rx="2" fill="#181308" stroke="#ca8a04" stroke-width="1.2"/><line x1="17" y1="36" x2="31" y2="36" stroke="#fde047" stroke-width="1.2"/><line x1="17" y1="39" x2="31" y2="39" stroke="#facc15" stroke-width="1.2"/><line x1="17" y1="42" x2="31" y2="42" stroke="#ca8a04" stroke-width="1.2"/><defs><linearGradient id="jbBg" x1="24" y1="5" x2="24" y2="50" gradientUnits="userSpaceOnUse"><stop stop-color="#3b2d0c"/><stop offset="1" stop-color="#0b0905"/></linearGradient></defs></svg></button>
+  <button id="open-stats-btn" class="codex-orb" style="display:none;flex-shrink:0;background:radial-gradient(circle at 35% 28%,#facc15,#a16207 72%) !important;border-color:#fef08a !important;color:#1c1404 !important;text-shadow:none !important;box-shadow:0 0 14px rgba(250,204,21,.6) !important" type="button" title="戰機詳細數值參數">戰機<br>詳情</button>
+  <button id="open-map-btn" class="btn" style="flex:1;min-width:0;margin:0;padding:11px 6px" type="button">啟動出擊</button>
+  <button id="open-codex-btn" class="codex-orb" style="flex-shrink:0;" type="button" title="全息圖鑑・成就殿堂">圖鑑<br>殿堂</button>
 </div>
 </div>
 <div id="map-overlay" class="overlay" style="display:none;justify-content:space-between;padding:14px 12px 16px;background:radial-gradient(circle at 50% 45%,rgba(12,18,36,.84),rgba(4,6,14,.94) 85%)">
@@ -1863,7 +1864,7 @@ syncHud();renderHangar();renderStarMap();requestAnimationFrame(loop);
   const stars=Array.from({length:55},(_,i)=>({x:(i*67)%W,y:(i*97)%H,s:1+(i%3),v:3+(i%5)*1.8}));
   const sparks=[];
   const spawnBoom=(x,y,col,n)=>{for(let i=0;i<n;i++){const a=Math.random()*6.283,sp=1.5+Math.random()*4.5;sparks.push({x,y,vx:Math.cos(a)*sp,vy:Math.sin(a)*sp,life:1,col});}};
-  const t0=performance.now(),DUR=7200;
+  let t0=performance.now();const DUR=7200;
   let boom1=false,boom2=false,boom3=false;
   function drawShip(x,y,sc,col,edge,flip){
     ctx.save();ctx.translate(x,y);if(flip)ctx.scale(1,-1);ctx.scale(sc,sc);
@@ -1955,7 +1956,8 @@ syncHud();renderHangar();renderStarMap();requestAnimationFrame(loop);
     ctx.restore();
     rafId=requestAnimationFrame(frame);
   }
-  rafId=requestAnimationFrame(frame);
+  const gate=document.getElementById("tap-start-gate"),gBtn=document.getElementById("tap-start-btn");
+  if(gate&&gBtn){gBtn.onclick=()=>{playLaserSfx();gate.style.display="none";t0=performance.now();rafId=requestAnimationFrame(frame);};}else{rafId=requestAnimationFrame(frame);}
 })();
 
 const shipLore={
@@ -2057,7 +2059,7 @@ function renderCodexModal(){
   let bodyHtml="";
   if(codexTab==="enemies"){
     const cur=enemyCodex[codexIdx];
-    const pills=enemyCodex.map((e,i)=>`<button type="button" data-cidx="${i}" style="padding:4px 7px;font-size:10px;border-radius:6px;border:1px solid ${i===codexIdx?"#fde047":"rgba(148,163,184,.35)"};background:${i===codexIdx?"rgba(250,204,21,.22)":"rgba(15,23,42,.8)"};color:${i===codexIdx?"#fef08a":"#cbd5e1"};cursor:pointer">${e.name.split("・")[0]}</button>`).join("");
+    const pills=enemyCodex.map((e,i)=>`<button type="button" data-cidx="${i}" style="flex:1;padding:6px 4px;font-size:11px;white-space:nowrap;border-radius:6px;border:1px solid ${i===codexIdx?"#fde047":"rgba(148,163,184,.35)"};background:${i===codexIdx?"rgba(250,204,21,.22)":"rgba(15,23,42,.8)"};color:${i===codexIdx?"#fef08a":"#cbd5e1"};cursor:pointer">${e.name.split("・")[0]}</button>`).join("");
     bodyHtml=`<div style="display:flex;flex-wrap:wrap;gap:4px;justify-content:center">${pills}</div><div style="position:relative;border:1px solid rgba(56,189,248,.45);border-radius:10px;background:rgba(4,9,20,.85);padding:4px"><canvas id="codex-cv" width="280" height="118" style="width:100%;height:118px;display:block"></canvas><div style="position:absolute;top:6px;left:8px;font-size:10px;color:#38bdf8;font-weight:800">◈ HOLO-SCAN 3D</div><div style="position:absolute;top:6px;right:8px;font-size:10px;color:#fde047;font-weight:800">${cur.tier}</div></div><div style="background:rgba(15,23,42,.88);border:1px solid rgba(212,175,55,.45);border-radius:10px;padding:8px 10px;text-align:left"><div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:4px"><span style="font-size:14px;font-weight:900;color:#fde047">${cur.name}</span><span style="font-size:10px;color:#7dd3fc">裝甲:${cur.hp}｜機動:${cur.spd}</span></div><div style="font-size:11px;color:#e2e8f0;line-height:1.45">${cur.desc}</div></div>`;
   }else if(codexTab==="ships"){
     const sIds=typeof shipOrder!=="undefined"?shipOrder:["normal","shield","butterfly","fighter","engineer","guard","sovereign"];
@@ -2074,7 +2076,7 @@ function renderCodexModal(){
     }).join("");
 bodyHtml=`<div style="font-size:10.5px;color:#fde047;font-weight:800;text-align:right;padding-right:4px">共 ${achs.length} 項成就・可領取獎勵：${claimCnt} 項</div><div class="gold-scroll" style="display:flex;flex-direction:column;gap:5px;overflow-y:auto;max-height:278px;padding-right:4px">${cards}</div>`;
 }
-m.innerHTML=`<div style="display:flex;justify-content:space-between;align-items:center"><span style="font-size:15px;font-weight:900;color:#fde047">◈ 星輝全息資料庫</span><div style="display:flex;gap:6px"><button id="cdx-tab-s" type="button" class="act" style="padding:4px 7px;font-size:10px;${codexTab==="ships"?"border-color:#fde047;color:#fde047":""}">我方戰機</button><button id="cdx-tab-e" type="button" class="act" style="padding:4px 7px;font-size:10px;${codexTab==="enemies"?"border-color:#fde047;color:#fde047":""}">敵機圖鑑</button><button id="cdx-tab-a" type="button" class="act" style="padding:4px 9px;font-size:11px;${codexTab==="ach"?"border-color:#fde047;color:#fde047":""}">榮耀成就</button></div></div>${bodyHtml}<button id="cdx-close" type="button" class="btn" style="padding:7px 16px;font-size:12px">返回整備庫</button>`;
+m.innerHTML=`<div style="display:flex;justify-content:space-between;align-items:center"><span style="font-size:15px;font-weight:900;color:#fde047">◈ 星輝全息資料庫</span><div style="display:flex;gap:6px"><button id="cdx-tab-s" type="button" class="act" style="flex:1;padding:6px 4px;font-size:11px;white-space:nowrap;${codexTab==="ships"?"border-color:#fde047;color:#fde047":""}">我方戰機</button><button id="cdx-tab-e" type="button" class="act" style="flex:1;padding:6px 4px;font-size:11px;white-space:nowrap;${codexTab==="enemies"?"border-color:#fde047;color:#fde047":""}">敵機圖鑑</button><button id="cdx-tab-a" type="button" class="act" style="padding:4px 9px;font-size:11px;${codexTab==="ach"?"border-color:#fde047;color:#fde047":""}">榮耀成就</button></div></div>${bodyHtml}<button id="cdx-close" type="button" class="btn" style="padding:7px 16px;font-size:12px">返回整備庫</button>`;
 m.style.display="flex";
 document.getElementById("cdx-tab-s").onclick=()=>{codexTab="ships";codexIdx=0;renderCodexModal();};
 document.getElementById("cdx-tab-e").onclick=()=>{codexTab="enemies";codexIdx=0;renderCodexModal();};
